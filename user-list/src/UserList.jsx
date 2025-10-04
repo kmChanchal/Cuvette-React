@@ -1,12 +1,14 @@
 import React from 'react'
+import UserCard from './UserCard'
 
-function UserList({users}) {
+function UserList({ users }) {
+  if (!users) return null;
   return (
-<>
-{users.map(user => (
-  <UserList user={user}/>
-  ))} 
-</>
+    <>
+      {users.map((user, index) => (
+        <UserCard key={index} user={user} />
+      ))}
+    </>
   )
 }
 

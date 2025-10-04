@@ -29,10 +29,7 @@ function App() {
   ];
 
   // ...existing code...
-
-
-
-  return (
+return (
     <>
       <UserList users={users}/> 
     </>
