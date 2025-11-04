@@ -1,14 +1,17 @@
-import React from 'react'
+import React, { useState } from 'react'
 import UserCard from './UserCard'
 
 function UserList({ users }) {
-  if (!users) return null;
+  const [counter,setCounter]=useState(0);
   return (
-    <>
-      {users.map((user, index) => (
-        <UserCard key={index} user={user} />
+    <div style={{display:'flex', justifyContent:'center',alignItems:'center',width:'100vw',gap:'10px'}}>
+
+      {users.map((user) => (
+        <UserCard key={user.profileImageUrl} user={user} counter={counter} setCounter={setCounter} />
       ))}
-    </>
+
+
+    </div>
   )
 }
 
